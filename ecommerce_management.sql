@@ -69,6 +69,10 @@ CREATE Table Customers(customer_id INT PRIMARY KEY,
                        address varchar(200),
                        registration_date date );
 
+-- making email unique
+ALTER TABLE Customers
+ADD CONSTRAINT email UNIQUE (email);
+
 -- Insert values in customers table
 INSERT INTO Customers
 (customer_id, name, email, phone_number, address, registration_date)
