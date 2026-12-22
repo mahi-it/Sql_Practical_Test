@@ -48,7 +48,7 @@ relational databases can be used to manage an e-commerce system.
 ## Project Structure
 
 ``` text
-SQL-E-Commerce-Project/
+Sql_Practical_Test/
 ├── README.md
 ├── ecommerce_management.sql
 ```
