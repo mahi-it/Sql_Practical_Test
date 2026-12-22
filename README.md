@@ -50,9 +50,7 @@ relational databases can be used to manage an e-commerce system.
 ``` text
 SQL-E-Commerce-Project/
 ├── README.md
-├── schema.sql
-├── insert_data.sql
-└── queries.sql
+├── ecommerce_management.sql
 ```
 
 ## Author
