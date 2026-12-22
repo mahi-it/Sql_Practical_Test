@@ -64,7 +64,7 @@ SELECT * from Products;
 -- Create Customers Table
 CREATE Table Customers(customer_id INT PRIMARY KEY,
                        name VARCHAR(90),
-                       email varchar(90),
+                       email varchar(90) UNIQUE,
                        phone_number varchar(20),
                        address varchar(200),
                        registration_date date );
