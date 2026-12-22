@@ -2,9 +2,7 @@
 
 ## About the Project
 
-This project is based on an e-commerce database. It helps manage
-products, categories, customers, orders, payments, and shipping details
-using SQL.
+The SQL E-Commerce Database Project focuses on managing an online shopping store using SQL. It stores and organizes data related to products, customers, orders, payments, and shipping. The project uses SQL queries to manage records, track stock, analyze sales, and understand customer purchases.
 
 ## Technologies Used
 
