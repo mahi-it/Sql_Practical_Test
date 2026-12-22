@@ -57,4 +57,5 @@ SQL-E-Commerce-Project/
 └── queries.sql
 ```
 
-**Created by: Hetvi Patel**
+## Author
+Mahi Patel 
